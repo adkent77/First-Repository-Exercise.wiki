@@ -1,4 +1,4 @@
-# Why am I learning git?
+# Why is Alexander learning git?
 
 Being a good technical writer means:
 
